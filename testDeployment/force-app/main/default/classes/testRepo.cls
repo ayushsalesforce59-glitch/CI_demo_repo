@@ -3,4 +3,4 @@ public with sharing class testRepo {
     list<contact>aclist=[select Id From contact limit 1];
     system.debug(aclist);
   }
-}  
+}
